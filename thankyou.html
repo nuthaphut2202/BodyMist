@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ขอบคุณสำหรับคำสั่งซื้อ — Body Scent</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .thankyou-section {
+      min-height: calc(100vh - 220px);
+      display: flex;
+      align-items: center;
+      padding: 96px 0;
+      background-color: var(--bg-primary);
+    }
+
+    .thankyou-card {
+      max-width: 640px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 64px 44px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-light);
+    }
+
+    .thankyou-divider {
+      width: 48px;
+      height: 1px;
+      background-color: var(--accent-gold);
+      margin: 24px auto;
+    }
+
+    .thankyou-text {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+      line-height: 1.85;
+      margin-bottom: 36px;
+    }
+
+    .thankyou-actions {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 600px) {
+      .thankyou-card {
+        padding: 44px 24px;
+      }
+
+      .thankyou-actions {
+        flex-direction: column;
+      }
+
+      .thankyou-actions .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="brand-logo">Body Scent</a>
+      <nav class="nav-links" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="product.html">สินค้าทั้งหมด</a>
+        <a href="order.html">สั่งซื้อ</a>
+        <a href="admin.html">แอดมิน</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="thankyou-section">
+      <div class="container">
+        <div class="thankyou-card">
+          <span class="eyebrow">Order Confirmed</span>
+          <h1>ขอบคุณสำหรับคำสั่งซื้อ</h1>
+          <div class="thankyou-divider" aria-hidden="true"></div>
+          <p class="thankyou-text">
+            ระบบได้รับข้อมูลคำสั่งซื้อของท่านเรียบร้อยแล้ว ทีมงาน Body Scent จะดำเนินการตรวจสอบและติดต่อกลับตามช่องทางที่แจ้งไว้โดยเร็วที่สุด
+          </p>
+          <div class="thankyou-actions">
+            <a href="product.html" class="btn">เลือกชมสินค้าเพิ่มเติม</a>
+            <a href="index.html" class="btn btn-gold">กลับหน้าแรก</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">Body Scent</a>
+          <p>
+            กลิ่นหอมละมุนที่สะท้อนตัวตนอย่างเรียบหรูในทุกวัน ออกแบบเพื่อความสมดุลระหว่างความสดชื่นและเสน่ห์อันนุ่มนวล
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-heading">นำทาง</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="product.html">สินค้าทั้งหมด</a></li>
+            <li><a href="order.html">สั่งซื้อสินค้า</a></li>
+            <li><a href="admin.html">แอดมิน</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">โทนกลิ่น</h4>
+          <ul class="footer-links">
+            <li><a href="product.html?mood=fresh">Fresh</a></li>
+            <li><a href="product.html?mood=sweet">Sweet</a></li>
+            <li><a href="product.html?mood=confident">Confident</a></li>
+            <li><a href="product.html?mood=romance">Romance</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; Body Scent. All rights reserved.</span>
+        <span>Minimalist Fragrance Collection</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

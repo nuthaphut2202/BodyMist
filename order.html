@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>สั่งซื้อสินค้า — Body Scent</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .order-section {
+      padding: 84px 0 110px;
+      background-color: var(--bg-primary);
+    }
+
+    .order-card {
+      max-width: 680px;
+      margin: 0 auto;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      padding: 48px 44px;
+    }
+
+    .order-card .form-group:last-of-type {
+      margin-bottom: 32px;
+    }
+
+    .order-actions {
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .order-actions .btn {
+      min-width: 220px;
+    }
+
+    @media (max-width: 600px) {
+      .order-card {
+        padding: 32px 22px;
+      }
+
+      .order-actions {
+        justify-content: stretch;
+      }
+
+      .order-actions .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="brand-logo">Body Scent</a>
+      <nav class="nav-links" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="product.html">สินค้าทั้งหมด</a>
+        <a href="order.html" class="active">สั่งซื้อ</a>
+        <a href="admin.html">แอดมิน</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section order-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Order Form</span>
+          <h1>สั่งซื้อสินค้า</h1>
+          <p>
+            กรอกรายละเอียดเพื่อยืนยันคำสั่งซื้อน้ำหอมฉีดตัวและโรลออนจาก Body Scent
+          </p>
+        </div>
+
+        <div class="order-card">
+          <form id="orderForm" novalidate>
+            <div class="form-group">
+              <label for="customerName" class="form-label">ชื่อลูกค้า</label>
+              <input
+                type="text"
+                id="customerName"
+                name="customerName"
+                class="form-control"
+                placeholder="กรอกชื่อ-นามสกุล"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contact" class="form-label">เบอร์โทร/Line</label>
+              <input
+                type="text"
+                id="contact"
+                name="contact"
+                class="form-control"
+                placeholder="กรอกเบอร์โทรศัพท์ หรือ ID Line"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="items" class="form-label">รายการสินค้า</label>
+              <input
+                type="text"
+                id="items"
+                name="items"
+                class="form-control"
+                placeholder="ชื่อสินค้าและขนาด"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="total" class="form-label">จำนวนเงินรวม</label>
+              <input
+                type="text"
+                id="total"
+                name="total"
+                class="form-control"
+                placeholder="ยอดรวม (บาท)"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="note" class="form-label">หมายเหตุ</label>
+              <textarea
+                id="note"
+                name="note"
+                class="form-control"
+                rows="4"
+                placeholder="รายละเอียดเพิ่มเติม เช่น ที่อยู่จัดส่ง หรือเวลาที่สะดวกติดต่อ"
+              ></textarea>
+            </div>
+
+            <div class="order-actions">
+              <button type="submit" class="btn">ยืนยันสั่งซื้อ</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">Body Scent</a>
+          <p>
+            กลิ่นหอมละมุนที่สะท้อนตัวตนอย่างเรียบหรูในทุกวัน ออกแบบเพื่อความสมดุลระหว่างความสดชื่นและเสน่ห์อันนุ่มนวล
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-heading">นำทาง</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="product.html">สินค้าทั้งหมด</a></li>
+            <li><a href="order.html">สั่งซื้อสินค้า</a></li>
+            <li><a href="admin.html">แอดมิน</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">โทนกลิ่น</h4>
+          <ul class="footer-links">
+            <li><a href="product.html?mood=fresh">Fresh</a></li>
+            <li><a href="product.html?mood=sweet">Sweet</a></li>
+            <li><a href="product.html?mood=confident">Confident</a></li>
+            <li><a href="product.html?mood=romance">Romance</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; Body Scent. All rights reserved.</span>
+        <span>Minimalist Fragrance Collection</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

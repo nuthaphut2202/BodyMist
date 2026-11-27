@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>จัดการคำสั่งซื้อ (แอดมิน) — Body Scent</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .admin-section {
+      padding: 84px 0 110px;
+      background-color: var(--bg-primary);
+    }
+
+    .table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-light);
+    }
+
+    #ordersTable {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 780px;
+      text-align: left;
+    }
+
+    #ordersTable thead th {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-primary);
+      background-color: var(--bg-secondary);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 16px 18px;
+      white-space: nowrap;
+    }
+
+    #ordersTable tbody td {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--border-light);
+      padding: 15px 18px;
+      vertical-align: top;
+      line-height: 1.6;
+    }
+
+    #ordersTable tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    #ordersTable tbody tr:hover td {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="brand-logo">Body Scent</a>
+      <nav class="nav-links" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="product.html">สินค้าทั้งหมด</a>
+        <a href="order.html">สั่งซื้อ</a>
+        <a href="admin.html" class="active">แอดมิน</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section admin-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Order Management</span>
+          <h1>รายการคำสั่งซื้อ</h1>
+          <p>
+            ข้อมูลคำสั่งซื้อทั้งหมดจากระบบ เรียงจากรายการล่าสุดขึ้นก่อน
+          </p>
+        </div>
+
+        <div class="table-wrapper">
+          <table id="ordersTable">
+            <thead>
+              <tr>
+                <th>วันเวลา</th>
+                <th>ชื่อลูกค้า</th>
+                <th>เบอร์โทร/Line</th>
+                <th>รายการสินค้า</th>
+                <th>จำนวนเงินรวม</th>
+                <th>หมายเหตุ</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">Body Scent</a>
+          <p>
+            กลิ่นหอมละมุนที่สะท้อนตัวตนอย่างเรียบหรูในทุกวัน ออกแบบเพื่อความสมดุลระหว่างความสดชื่นและเสน่ห์อันนุ่มนวล
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-heading">นำทาง</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="product.html">สินค้าทั้งหมด</a></li>
+            <li><a href="order.html">สั่งซื้อสินค้า</a></li>
+            <li><a href="admin.html">แอดมิน</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">โทนกลิ่น</h4>
+          <ul class="footer-links">
+            <li><a href="product.html?mood=fresh">Fresh</a></li>
+            <li><a href="product.html?mood=sweet">Sweet</a></li>
+            <li><a href="product.html?mood=confident">Confident</a></li>
+            <li><a href="product.html?mood=romance">Romance</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; Body Scent. All rights reserved.</span>
+        <span>Minimalist Fragrance Collection</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

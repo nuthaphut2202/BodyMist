@@ -1,0 +1,102 @@
+[
+  {
+    "id": "bs-spray-fresh-30",
+    "name": "น้ำหอมฉีดตัว Fresh",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/fresh.jpg",
+    "description": "กลิ่นหอมสะอาด สดชื่น เบาสบายเหมือนเพิ่งอาบน้ำเสร็จ เหมาะสำหรับวันสบายๆ และอากาศเมืองร้อน"
+  },
+  {
+    "id": "bs-spray-fresh-100",
+    "name": "น้ำหอมฉีดตัว Fresh",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/fresh.jpg",
+    "description": "กลิ่นหอมสะอาด สดชื่น เบาสบายเหมือนเพิ่งอาบน้ำเสร็จ ขวดใหญ่สุดคุ้ม ใช้ฉีดเติมความสดชื่นได้ตลอดทั้งวัน"
+  },
+  {
+    "id": "bs-spray-sweet-30",
+    "name": "น้ำหอมฉีดตัว Sweet",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/sweet.jpg",
+    "description": "กลิ่นหอมหวานละมุน นุ่มนวล ดูน่าทะนุถนอม ไม่เลี่ยนจนเกินไป ให้ความรู้สึกอบอุ่นและเป็นมิตร"
+  },
+  {
+    "id": "bs-spray-sweet-100",
+    "name": "น้ำหอมฉีดตัว Sweet",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/sweet.jpg",
+    "description": "กลิ่นหอมหวานละมุน นุ่มนวล ดูน่าทะนุถนอม ขนาดใหญ่สำหรับคนที่หลงใหลความหอมหวานอย่างมีระดับ"
+  },
+  {
+    "id": "bs-spray-confident-30",
+    "name": "น้ำหอมฉีดตัว Confident",
+    "mood": "confident",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/confident.jpg",
+    "description": "กลิ่นหอมสุขุม นุ่มลึก มีเสน่ห์น่าค้นหา เสริมบุคลิกให้ดูมั่นใจและน่าเชื่อถือในทุกโอกาสสำคัญ"
+  },
+  {
+    "id": "bs-spray-confident-100",
+    "name": "น้ำหอมฉีดตัว Confident",
+    "mood": "confident",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/confident.jpg",
+    "description": "กลิ่นหอมสุขุม นุ่มลึก มีเสน่ห์น่าค้นหา ขนาดใหญ่พร้อมใช้งานทุกวันทำงานและวันออกงานสังคม"
+  },
+  {
+    "id": "bs-spray-romance-30",
+    "name": "น้ำหอมฉีดตัว Romance",
+    "mood": "romance",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/romance.jpg",
+    "description": "กลิ่นหอมเย้ายวน ชวนหลงใหล แฝงความหรูหราโรแมนติก สร้างความประทับใจไม่รู้ลืมในค่ำคืนพิเศษ"
+  },
+  {
+    "id": "bs-spray-romance-100",
+    "name": "น้ำหอมฉีดตัว Romance",
+    "mood": "romance",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/romance.jpg",
+    "description": "กลิ่นหอมเย้ายวน ชวนหลงใหล แฝงความหรูหราโรแมนติก ขวดใหญ่สำหรับเติมเสน่ห์อันน่าดึงดูดได้ทุกเวลา"
+  },
+  {
+    "id": "bs-rollon-fresh",
+    "name": "โรลออน Fresh",
+    "mood": "fresh",
+    "type": "rollon",
+    "size": "50ml",
+    "price": 149,
+    "image": "images/fresh.jpg",
+    "description": "โรลออนระงับกลิ่นกายสูตรแห้งสบาย มอบความหอมสะอาดสดชื่นยาวนาน อ่อนโยนและไม่ทิ้งคราบบนเสื้อผ้า"
+  },
+  {
+    "id": "bs-rollon-sweet",
+    "name": "โรลออน Sweet",
+    "mood": "sweet",
+    "type": "rollon",
+    "size": "50ml",
+    "price": 149,
+    "image": "images/sweet.jpg",
+    "description": "โรลออนระงับกลิ่นกายกลิ่นหอมหวานละมุน ปกป้องมั่นใจตลอดวันพร้อมบำรุงผิวใต้วงแขนให้เรียบเนียน"
+  }
+]
